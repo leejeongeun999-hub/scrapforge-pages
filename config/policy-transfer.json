@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "targetId": "published-scrapforge-project-pages-policy",
+  "targetUuid": "a9c7843e-f082-415e-827d-554a6ab479ac",
+  "platform": "web-policy",
+  "accountIdentity": {
+    "repository": "leejeongeun999-hub/scrapforge-pages",
+    "url": "https://leejeongeun999-hub.github.io/scrapforge-pages/privacy.html",
+    "appStoreId": "6787788750"
+  },
+  "identityFiles": [
+    "index.html",
+    "privacy.html"
+  ],
+  "policyFiles": [
+    "config/policy-transfer.json"
+  ],
+  "receiptDirectory": ".policy-transfer/scrapforge-privacy-policy",
+  "revisionPolicy": "git-clean",
+  "verificationCommands": {
+    "app-review-remediation": [
+      "bash",
+      "scripts/verify_scrapforge_privacy.sh"
+    ]
+  }
+}
